@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29 00:01:09",
+  "lastUpdated": "2026-12-29 21:41:10",
   "totalStocks": 23,
   "failed": [],
   "stocks": [
@@ -8,24 +8,24 @@
       "name": "أرامكو السعودية",
       "sector": "energy",
       "sector_ar": "الطاقة",
-      "price": 26.16,
+      "price": 26.24,
       "change": 0.31,
       "changeAbs": 0.08,
       "up": true,
-      "prevClose": 26.08,
-      "open": 26.08,
-      "dayHigh": 26.18,
-      "dayLow": 26.02,
+      "prevClose": 26.16,
+      "open": 26.06,
+      "dayHigh": 26.24,
+      "dayLow": 26.06,
       "high52": 27.96,
       "low52": 23.29,
-      "market": "6.33 تريليون",
-      "pe": "14.06x",
-      "div": "5.2%",
+      "market": "6.35 تريليون",
+      "pe": "14.11x",
+      "div": "5.19%",
       "divAmount": 0.34,
       "eps": 1.86,
-      "pbv": "3.86x",
+      "pbv": "3.87x",
       "roe": "25.2%",
-      "vol": "2.61M",
+      "vol": "4.18M",
       "shares": "241.91B",
       "employees": "غير متاح",
       "website": "https://www.aramco.com",
@@ -106,7 +106,7 @@
       "freeCashFlow": 343.48,
       "netIncomeB": 448.49,
       "debtToEquity": 19.39,
-      "evEbitda": 7.42,
+      "evEbitda": 7.44,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -150,14 +150,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 22.52,
-          "high": 22.55,
-          "low": 22.34,
-          "close": 22.35,
-          "volume": 7912333
-        },
         {
           "date": "2025-12-29",
           "open": 22.36,
@@ -2136,11 +2128,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 26.08,
+          "high": 26.18,
+          "low": 26.02,
+          "close": 26.16,
+          "volume": 2612097
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 2612097
+          "volume": 4181640
         }
       ]
     },
@@ -2149,24 +2149,24 @@
       "name": "مصرف الراجحي",
       "sector": "banking",
       "sector_ar": "البنوك",
-      "price": 58.65,
-      "change": -0.09,
-      "changeAbs": -0.05,
+      "price": 57.95,
+      "change": -1.19,
+      "changeAbs": -0.7,
       "up": false,
-      "prevClose": 58.7,
-      "open": 58.75,
-      "dayHigh": 58.9,
-      "dayLow": 58.35,
+      "prevClose": 58.65,
+      "open": 58.5,
+      "dayHigh": 58.65,
+      "dayLow": 57.75,
       "high52": 73.4,
       "low52": 57.65,
-      "market": "351.90B",
-      "pe": "13.7x",
-      "div": "4.29%",
+      "market": "347.70B",
+      "pe": "13.54x",
+      "div": "4.3%",
       "divAmount": 1.26,
       "eps": 4.28,
-      "pbv": "2.94x",
+      "pbv": "2.91x",
       "roe": "18.68%",
-      "vol": "2.67M",
+      "vol": "5.47M",
       "shares": "6.00B",
       "employees": "24712",
       "website": "https://www.alrajhibank.com.sa",
@@ -2209,7 +2209,7 @@
             "period": "2026",
             "amount": "1.26 ر.س",
             "date": "22 September 2026",
-            "yield": "2.1%"
+            "yield": "2.2%"
           },
           {
             "period": "2026",
@@ -2273,14 +2273,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 62.4,
-          "high": 62.4,
-          "low": 61.75,
-          "close": 61.75,
-          "volume": 1620643
-        },
         {
           "date": "2025-12-29",
           "open": 61.82,
@@ -4259,11 +4251,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 58.75,
+          "high": 58.9,
+          "low": 58.35,
+          "close": 58.65,
+          "volume": 2666015
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 2666015
+          "volume": 5466775
         }
       ]
     },
@@ -4272,24 +4272,24 @@
       "name": "البنك الأهلي",
       "sector": "banking",
       "sector_ar": "البنوك",
-      "price": 35.9,
-      "change": 0.11,
-      "changeAbs": 0.04,
+      "price": 36.12,
+      "change": 0.61,
+      "changeAbs": 0.22,
       "up": true,
-      "prevClose": 35.86,
-      "open": 35.74,
-      "dayHigh": 35.9,
-      "dayLow": 35.58,
+      "prevClose": 35.9,
+      "open": 35.9,
+      "dayHigh": 36.14,
+      "dayLow": 35.7,
       "high52": 45.24,
       "low52": 33.72,
-      "market": "213.07B",
-      "pe": "8.61x",
+      "market": "214.37B",
+      "pe": "8.66x",
       "div": "6.41%",
       "divAmount": 1.15,
       "eps": 4.17,
       "pbv": "1.14x",
       "roe": "12.73%",
-      "vol": "783,161",
+      "vol": "2.80M",
       "shares": "5.93B",
       "employees": "15338",
       "website": "https://www.alahli.com",
@@ -4402,14 +4402,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 35.97,
-          "high": 36.21,
-          "low": 35.64,
-          "close": 35.64,
-          "volume": 609656
-        },
         {
           "date": "2025-12-29",
           "open": 35.83,
@@ -6388,11 +6380,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 35.74,
+          "high": 35.9,
+          "low": 35.56,
+          "close": 35.9,
+          "volume": 783161
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 783161
+          "volume": 2798835
         }
       ]
     },
@@ -6401,24 +6401,24 @@
       "name": "stc الاتصالات",
       "sector": "telecom",
       "sector_ar": "الاتصالات",
-      "price": 40.88,
-      "change": 0.25,
-      "changeAbs": 0.1,
+      "price": 41.1,
+      "change": 0.54,
+      "changeAbs": 0.22,
       "up": true,
-      "prevClose": 40.78,
-      "open": 40.8,
-      "dayHigh": 40.88,
+      "prevClose": 40.88,
+      "open": 40.84,
+      "dayHigh": 41.18,
       "dayLow": 40.56,
       "high52": 45.1,
       "low52": 39.86,
-      "market": "203.77B",
-      "pe": "14.34x",
-      "div": "5.39%",
+      "market": "204.86B",
+      "pe": "14.42x",
+      "div": "5.38%",
       "divAmount": 0.55,
       "eps": 2.85,
-      "pbv": "2.38x",
+      "pbv": "2.39x",
       "roe": "16.62%",
-      "vol": "1.16M",
+      "vol": "1.51M",
       "shares": "4.98B",
       "employees": "غير متاح",
       "website": "https://www.stc.com.sa",
@@ -6499,7 +6499,7 @@
       "freeCashFlow": 5.3,
       "netIncomeB": 14.22,
       "debtToEquity": 29.44,
-      "evEbitda": 9.32,
+      "evEbitda": 9.37,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -6537,14 +6537,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 40.65,
-          "high": 40.73,
-          "low": 40.39,
-          "close": 40.39,
-          "volume": 2026097
-        },
         {
           "date": "2025-12-29",
           "open": 40.39,
@@ -8523,11 +8515,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 40.8,
+          "high": 40.88,
+          "low": 40.5,
+          "close": 40.88,
+          "volume": 1163513
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 1163513
+          "volume": 1508218
         }
       ]
     },
@@ -8536,24 +8536,24 @@
       "name": "اتحاد الاتصالات",
       "sector": "telecom",
       "sector_ar": "الاتصالات",
-      "price": 69.2,
+      "price": 69.45,
       "change": 0.36,
       "changeAbs": 0.25,
       "up": true,
-      "prevClose": 68.95,
-      "open": 68.65,
-      "dayHigh": 70.05,
-      "dayLow": 68.3,
+      "prevClose": 69.2,
+      "open": 68.7,
+      "dayHigh": 69.85,
+      "dayLow": 68.7,
       "high52": 89.45,
       "low52": 51.95,
-      "market": "5.35B",
-      "pe": "11.81x",
-      "div": "7.25%",
+      "market": "5.37B",
+      "pe": "11.85x",
+      "div": "7.23%",
       "divAmount": 2.0,
       "eps": 5.86,
-      "pbv": "3.29x",
+      "pbv": "3.31x",
       "roe": "26.16%",
-      "vol": "96,775",
+      "vol": "180,798",
       "shares": "77.37M",
       "employees": "غير متاح",
       "website": "https://www.extra.com",
@@ -8634,7 +8634,7 @@
       "freeCashFlow": 0.04,
       "netIncomeB": 0.46,
       "debtToEquity": 100.78,
-      "evEbitda": 11.63,
+      "evEbitda": 11.66,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -8660,14 +8660,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 81.49,
-          "high": 81.49,
-          "low": 80.46,
-          "close": 80.83,
-          "volume": 56934
-        },
         {
           "date": "2025-12-29",
           "open": 80.37,
@@ -10646,11 +10638,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 68.65,
+          "high": 70.05,
+          "low": 68.3,
+          "close": 69.2,
+          "volume": 96775
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 96775
+          "volume": 180798
         }
       ]
     },
@@ -10659,24 +10659,24 @@
       "name": "سابك",
       "sector": "energy",
       "sector_ar": "الطاقة",
-      "price": 48.1,
-      "change": 0.84,
-      "changeAbs": 0.4,
+      "price": 48.38,
+      "change": 0.58,
+      "changeAbs": 0.28,
       "up": true,
-      "prevClose": 47.7,
-      "open": 47.7,
-      "dayHigh": 48.18,
-      "dayLow": 47.7,
+      "prevClose": 48.1,
+      "open": 47.86,
+      "dayHigh": 48.5,
+      "dayLow": 47.56,
       "high52": 62.5,
       "low52": 42.64,
-      "market": "144.30B",
-      "pe": "21.96x",
-      "div": "4.61%",
+      "market": "145.14B",
+      "pe": "22.09x",
+      "div": "4.57%",
       "divAmount": 1.1,
       "eps": 2.19,
       "pbv": "1.18x",
       "roe": "0.42%",
-      "vol": "351,053",
+      "vol": "605,290",
       "shares": "3.00B",
       "employees": "غير متاح",
       "website": "https://www.sabic.com",
@@ -10757,7 +10757,7 @@
       "freeCashFlow": 7.05,
       "netIncomeB": 0.05,
       "debtToEquity": 31.03,
-      "evEbitda": 17.68,
+      "evEbitda": 17.76,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -10801,14 +10801,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 49.75,
-          "high": 49.8,
-          "low": 48.84,
-          "close": 48.84,
-          "volume": 960225
-        },
         {
           "date": "2025-12-29",
           "open": 48.84,
@@ -12787,11 +12779,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 47.7,
+          "high": 48.18,
+          "low": 47.7,
+          "close": 48.1,
+          "volume": 351053
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 351053
+          "volume": 605290
         }
       ]
     },
@@ -12800,24 +12800,24 @@
       "name": "العثيم",
       "sector": "retail",
       "sector_ar": "التجزئة",
-      "price": 13.85,
-      "change": 6.54,
-      "changeAbs": 0.85,
-      "up": true,
-      "prevClose": 13.0,
-      "open": 13.31,
-      "dayHigh": 13.97,
-      "dayLow": 13.06,
+      "price": 13.66,
+      "change": -1.37,
+      "changeAbs": -0.19,
+      "up": false,
+      "prevClose": 13.85,
+      "open": 13.94,
+      "dayHigh": 13.96,
+      "dayLow": 13.45,
       "high52": 13.97,
       "low52": 8.98,
-      "market": "436.28M",
-      "pe": "12.15x",
+      "market": "430.29M",
+      "pe": "11.98x",
       "div": "غير متاح",
       "divAmount": 0.0,
       "eps": 1.14,
-      "pbv": "1.53x",
+      "pbv": "1.51x",
       "roe": "12.11%",
-      "vol": "2.08M",
+      "vol": "1.07M",
       "shares": "31.50M",
       "employees": "غير متاح",
       "website": "https://anaamgroup.com",
@@ -12861,7 +12861,7 @@
       "freeCashFlow": -0.1,
       "netIncomeB": 0.04,
       "debtToEquity": 46.32,
-      "evEbitda": -97.71,
+      "evEbitda": -96.68,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -12887,14 +12887,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 11.72,
-          "high": 11.73,
-          "low": 11.22,
-          "close": 11.22,
-          "volume": 175508
-        },
         {
           "date": "2025-12-29",
           "open": 11.25,
@@ -14873,11 +14865,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 13.31,
+          "high": 13.97,
+          "low": 13.06,
+          "close": 13.85,
+          "volume": 2076431
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 2076431
+          "volume": 1070203
         }
       ]
     },
@@ -14886,24 +14886,24 @@
       "name": "دله البركة",
       "sector": "health",
       "sector_ar": "الصحة",
-      "price": 9.83,
-      "change": -1.9,
-      "changeAbs": -0.19,
-      "up": false,
-      "prevClose": 10.02,
-      "open": 10.04,
-      "dayHigh": 10.15,
-      "dayLow": 9.82,
+      "price": 10.0,
+      "change": 1.73,
+      "changeAbs": 0.17,
+      "up": true,
+      "prevClose": 9.83,
+      "open": 9.75,
+      "dayHigh": 10.1,
+      "dayLow": 9.75,
       "high52": 20.05,
       "low52": 9.64,
-      "market": "1.13B",
-      "pe": "-9.19x",
+      "market": "1.15B",
+      "pe": "-9.35x",
       "div": "غير متاح",
       "divAmount": 1.83,
       "eps": -4.32,
-      "pbv": "-0.61x",
+      "pbv": "-0.62x",
       "roe": "غير متاح",
-      "vol": "283,243",
+      "vol": "285,738",
       "shares": "114.77M",
       "employees": "4107",
       "website": "https://www.cenomiretail.com",
@@ -14946,37 +14946,37 @@
             "period": "2015",
             "amount": "1.83 ر.س",
             "date": "01 July 2015",
-            "yield": "18.6%"
+            "yield": "18.3%"
           },
           {
             "period": "2014",
             "amount": "2.29 ر.س",
             "date": "26 October 2014",
-            "yield": "23.3%"
+            "yield": "22.9%"
           },
           {
             "period": "2014",
             "amount": "2.74 ر.س",
             "date": "27 April 2014",
-            "yield": "27.9%"
+            "yield": "27.4%"
           },
           {
             "period": "2013",
             "amount": "1.37 ر.س",
             "date": "07 November 2013",
-            "yield": "14.0%"
+            "yield": "13.7%"
           },
           {
             "period": "2013",
             "amount": "1.83 ر.س",
             "date": "27 April 2013",
-            "yield": "18.6%"
+            "yield": "18.3%"
           },
           {
             "period": "2012",
             "amount": "1.22 ر.س",
             "date": "18 January 2012",
-            "yield": "12.4%"
+            "yield": "12.2%"
           }
         ]
       },
@@ -14984,7 +14984,7 @@
       "freeCashFlow": -0.06,
       "netIncomeB": -0.47,
       "debtToEquity": 0.0,
-      "evEbitda": 19.61,
+      "evEbitda": 19.67,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -15010,14 +15010,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 19.87,
-          "high": 19.94,
-          "low": 18.97,
-          "close": 19.1,
-          "volume": 1055177
-        },
         {
           "date": "2025-12-29",
           "open": 19.1,
@@ -16996,11 +16988,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 10.04,
+          "high": 10.15,
+          "low": 9.82,
+          "close": 9.83,
+          "volume": 283243
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 283243
+          "volume": 285738
         }
       ]
     },
@@ -17009,24 +17009,24 @@
       "name": "بنك الرياض",
       "sector": "banking",
       "sector_ar": "البنوك",
-      "price": 19.95,
-      "change": 0.45,
-      "changeAbs": 0.09,
+      "price": 20.0,
+      "change": 0.25,
+      "changeAbs": 0.05,
       "up": true,
-      "prevClose": 19.86,
-      "open": 19.86,
-      "dayHigh": 19.95,
-      "dayLow": 19.76,
+      "prevClose": 19.95,
+      "open": 19.85,
+      "dayHigh": 20.0,
+      "dayLow": 19.74,
       "high52": 22.41,
       "low52": 18.59,
-      "market": "79.47B",
-      "pe": "7.5x",
-      "div": "5.3%",
+      "market": "79.67B",
+      "pe": "7.52x",
+      "div": "5.28%",
       "divAmount": 0.64,
       "eps": 2.66,
       "pbv": "1.19x",
       "roe": "13.25%",
-      "vol": "470,254",
+      "vol": "742,101",
       "shares": "3.98B",
       "employees": "5583",
       "website": "https://www.riyadbank.com",
@@ -17151,14 +17151,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 18.81,
-          "high": 19.0,
-          "low": 18.64,
-          "close": 19.0,
-          "volume": 914190
-        },
         {
           "date": "2025-12-29",
           "open": 18.99,
@@ -19137,11 +19129,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 19.86,
+          "high": 19.95,
+          "low": 19.76,
+          "close": 19.95,
+          "volume": 470254
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 470254
+          "volume": 742101
         }
       ]
     },
@@ -19150,24 +19150,24 @@
       "name": "نادك",
       "sector": "telecom",
       "sector_ar": "الاتصالات",
-      "price": 18.02,
-      "change": -0.88,
-      "changeAbs": -0.16,
+      "price": 17.42,
+      "change": -3.33,
+      "changeAbs": -0.6,
       "up": false,
-      "prevClose": 18.18,
-      "open": 18.17,
-      "dayHigh": 18.18,
-      "dayLow": 17.98,
+      "prevClose": 18.02,
+      "open": 17.9,
+      "dayHigh": 17.9,
+      "dayLow": 17.31,
       "high52": 28.96,
-      "low52": 17.98,
-      "market": "2.88B",
-      "pe": "12.69x",
-      "div": "4.4%",
+      "low52": 17.31,
+      "market": "2.79B",
+      "pe": "12.27x",
+      "div": "4.44%",
       "divAmount": 0.2,
       "eps": 1.42,
-      "pbv": "1.39x",
+      "pbv": "1.35x",
       "roe": "11.22%",
-      "vol": "235,051",
+      "vol": "691,532",
       "shares": "160.00M",
       "employees": "غير متاح",
       "website": "https://alhammadi.com",
@@ -19240,7 +19240,7 @@
             "period": "2025",
             "amount": "0.35 ر.س",
             "date": "13 August 2025",
-            "yield": "1.9%"
+            "yield": "2.0%"
           }
         ]
       },
@@ -19248,7 +19248,7 @@
       "freeCashFlow": -0.05,
       "netIncomeB": 0.23,
       "debtToEquity": 13.18,
-      "evEbitda": 10.62,
+      "evEbitda": 10.29,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -19274,14 +19274,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 27.67,
-          "high": 27.8,
-          "low": 27.18,
-          "close": 27.24,
-          "volume": 73471
-        },
         {
           "date": "2025-12-29",
           "open": 27.34,
@@ -21260,11 +21252,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 18.17,
+          "high": 18.18,
+          "low": 17.98,
+          "close": 18.02,
+          "volume": 235051
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 235051
+          "volume": 691532
         }
       ]
     },
@@ -21273,24 +21273,24 @@
       "name": "ساب",
       "sector": "banking",
       "sector_ar": "البنوك",
-      "price": 31.58,
-      "change": 0.25,
-      "changeAbs": 0.08,
+      "price": 31.74,
+      "change": 0.51,
+      "changeAbs": 0.16,
       "up": true,
-      "prevClose": 31.5,
-      "open": 31.36,
-      "dayHigh": 31.58,
-      "dayLow": 31.24,
+      "prevClose": 31.58,
+      "open": 31.44,
+      "dayHigh": 31.74,
+      "dayLow": 31.18,
       "high52": 37.92,
       "low52": 30.3,
-      "market": "64.89B",
-      "pe": "8.27x",
-      "div": "6.35%",
+      "market": "65.22B",
+      "pe": "8.31x",
+      "div": "6.33%",
       "divAmount": 1.0,
       "eps": 3.82,
-      "pbv": "0.95x",
+      "pbv": "0.96x",
       "roe": "10.89%",
-      "vol": "279,536",
+      "vol": "737,081",
       "shares": "2.05B",
       "employees": "4473",
       "website": "https://www.sab.com",
@@ -21416,14 +21416,6 @@
       "peers": [],
       "historical": [
         {
-          "date": "2025-12-28",
-          "open": 30.48,
-          "high": 30.54,
-          "low": 30.06,
-          "close": 30.54,
-          "volume": 963825
-        },
-        {
           "date": "2025-12-29",
           "open": 30.27,
           "high": 30.55,
@@ -21450,7 +21442,7 @@
         {
           "date": "2026-01-01",
           "open": 30.59,
-          "high": 30.87,
+          "high": 30.88,
           "low": 30.59,
           "close": 30.76,
           "volume": 291324
@@ -23401,11 +23393,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 31.36,
+          "high": 31.58,
+          "low": 31.24,
+          "close": 31.58,
+          "volume": 279536
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 279536
+          "volume": 737081
         }
       ]
     },
@@ -23415,23 +23415,23 @@
       "sector": "banking",
       "sector_ar": "البنوك",
       "price": 19.67,
-      "change": -0.25,
-      "changeAbs": -0.05,
-      "up": false,
-      "prevClose": 19.72,
-      "open": 19.7,
-      "dayHigh": 19.71,
-      "dayLow": 19.39,
+      "change": 0.0,
+      "changeAbs": 0.0,
+      "up": true,
+      "prevClose": 19.67,
+      "open": 19.6,
+      "dayHigh": 19.7,
+      "dayLow": 19.48,
       "high52": 27.62,
       "low52": 19.39,
       "market": "29.50B",
       "pe": "10.24x",
-      "div": "5.07%",
+      "div": "5.08%",
       "divAmount": 0.5,
       "eps": 1.92,
       "pbv": "1.67x",
       "roe": "13.97%",
-      "vol": "772,657",
+      "vol": "929,224",
       "shares": "1.50B",
       "employees": "3665",
       "website": "https://www.bankalbilad.com.sa",
@@ -23538,14 +23538,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 24.05,
-          "high": 24.05,
-          "low": 23.49,
-          "close": 23.49,
-          "volume": 558173
-        },
         {
           "date": "2025-12-29",
           "open": 23.49,
@@ -25524,11 +25516,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 19.7,
+          "high": 19.71,
+          "low": 19.39,
+          "close": 19.67,
+          "volume": 772657
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 772657
+          "volume": 929224
         }
       ]
     },
@@ -25537,24 +25537,24 @@
       "name": "بنك الجزيرة",
       "sector": "banking",
       "sector_ar": "البنوك",
-      "price": 10.14,
-      "change": 0.7,
-      "changeAbs": 0.07,
+      "price": 10.15,
+      "change": 0.1,
+      "changeAbs": 0.01,
       "up": true,
-      "prevClose": 10.07,
-      "open": 10.08,
-      "dayHigh": 10.14,
-      "dayLow": 10.05,
+      "prevClose": 10.14,
+      "open": 10.1,
+      "dayHigh": 10.22,
+      "dayLow": 10.07,
       "high52": 12.77,
       "low52": 10.03,
-      "market": "12.94B",
-      "pe": "10.35x",
-      "div": "9.93%",
+      "market": "12.95B",
+      "pe": "10.36x",
+      "div": "9.86%",
       "divAmount": 0.5,
       "eps": 0.98,
       "pbv": "0.85x",
       "roe": "7.46%",
-      "vol": "1.86M",
+      "vol": "2.11M",
       "shares": "1.28B",
       "employees": "2770",
       "website": "https://www.bankaljazira.com",
@@ -25661,14 +25661,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 10.54,
-          "high": 10.55,
-          "low": 10.38,
-          "close": 10.39,
-          "volume": 3241170
-        },
         {
           "date": "2025-12-29",
           "open": 10.42,
@@ -27647,11 +27639,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 10.08,
+          "high": 10.14,
+          "low": 10.05,
+          "close": 10.14,
+          "volume": 1863841
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 1863841
+          "volume": 2105639
         }
       ]
     },
@@ -27660,24 +27660,24 @@
       "name": "بنك الإنماء",
       "sector": "banking",
       "sector_ar": "البنوك",
-      "price": 20.72,
-      "change": 0.05,
-      "changeAbs": 0.01,
+      "price": 20.8,
+      "change": 0.39,
+      "changeAbs": 0.08,
       "up": true,
-      "prevClose": 20.71,
-      "open": 20.71,
-      "dayHigh": 20.73,
-      "dayLow": 20.6,
+      "prevClose": 20.72,
+      "open": 20.72,
+      "dayHigh": 20.92,
+      "dayLow": 20.65,
       "high52": 26.0,
       "low52": 20.02,
-      "market": "62.16B",
-      "pe": "10.57x",
+      "market": "62.40B",
+      "pe": "10.61x",
       "div": "4.83%",
       "divAmount": 0.25,
       "eps": 1.96,
       "pbv": "1.62x",
       "roe": "13.18%",
-      "vol": "1.39M",
+      "vol": "2.52M",
       "shares": "3.00B",
       "employees": "4216",
       "website": "https://www.alinma.com",
@@ -27790,14 +27790,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 19.69,
-          "high": 19.71,
-          "low": 19.53,
-          "close": 19.58,
-          "volume": 2644186
-        },
         {
           "date": "2025-12-29",
           "open": 19.58,
@@ -29776,11 +29768,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 20.71,
+          "high": 20.73,
+          "low": 20.6,
+          "close": 20.72,
+          "volume": 1392279
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 1392279
+          "volume": 2521886
         }
       ]
     },
@@ -29789,24 +29789,24 @@
       "name": "جرير للتسويق",
       "sector": "retail",
       "sector_ar": "التجزئة",
-      "price": 14.96,
-      "change": -0.86,
-      "changeAbs": -0.13,
+      "price": 14.89,
+      "change": -0.47,
+      "changeAbs": -0.07,
       "up": false,
-      "prevClose": 15.09,
-      "open": 15.09,
-      "dayHigh": 15.11,
-      "dayLow": 14.82,
+      "prevClose": 14.96,
+      "open": 14.9,
+      "dayHigh": 14.94,
+      "dayLow": 14.7,
       "high52": 18.38,
       "low52": 12.69,
-      "market": "17.95B",
-      "pe": "15.42x",
-      "div": "7.95%",
+      "market": "17.87B",
+      "pe": "15.35x",
+      "div": "8.02%",
       "divAmount": 0.3,
       "eps": 0.97,
-      "pbv": "9.87x",
+      "pbv": "9.82x",
       "roe": "65.0%",
-      "vol": "1.50M",
+      "vol": "1.35M",
       "shares": "1.20B",
       "employees": "غير متاح",
       "website": "https://www.jarir.com",
@@ -29887,7 +29887,7 @@
       "freeCashFlow": 0.99,
       "netIncomeB": 1.17,
       "debtToEquity": 41.22,
-      "evEbitda": 13.89,
+      "evEbitda": 13.83,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -29913,14 +29913,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 12.16,
-          "high": 12.19,
-          "low": 12.06,
-          "close": 12.06,
-          "volume": 478442
-        },
         {
           "date": "2025-12-29",
           "open": 12.06,
@@ -31899,11 +31891,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 15.09,
+          "high": 15.11,
+          "low": 14.82,
+          "close": 14.96,
+          "volume": 1499853
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 1499853
+          "volume": 1349533
         }
       ]
     },
@@ -31912,24 +31912,24 @@
       "name": "بن داود التجارية",
       "sector": "retail",
       "sector_ar": "التجزئة",
-      "price": 3.79,
-      "change": -2.57,
-      "changeAbs": -0.1,
-      "up": false,
-      "prevClose": 3.89,
-      "open": 3.92,
-      "dayHigh": 3.92,
-      "dayLow": 3.71,
+      "price": 3.93,
+      "change": 3.69,
+      "changeAbs": 0.14,
+      "up": true,
+      "prevClose": 3.79,
+      "open": 3.78,
+      "dayHigh": 3.95,
+      "dayLow": 3.77,
       "high52": 5.47,
       "low52": 3.7,
-      "market": "4.33B",
-      "pe": "15.79x",
-      "div": "2.06%",
+      "market": "4.49B",
+      "pe": "16.38x",
+      "div": "2.11%",
       "divAmount": 0.04,
       "eps": 0.24,
-      "pbv": "2.66x",
+      "pbv": "2.75x",
       "roe": "16.62%",
-      "vol": "1.66M",
+      "vol": "863,349",
       "shares": "1.14B",
       "employees": "غير متاح",
       "website": "https://www.bindawoodholding.com",
@@ -31972,37 +31972,37 @@
             "period": "2026",
             "amount": "0.04 ر.س",
             "date": "06 December 2026",
-            "yield": "1.1%"
+            "yield": "1.0%"
           },
           {
             "period": "2026",
             "amount": "0.04 ر.س",
             "date": "08 June 2026",
-            "yield": "1.1%"
+            "yield": "1.0%"
           },
           {
             "period": "2025",
             "amount": "0.04 ر.س",
             "date": "07 December 2025",
-            "yield": "1.1%"
+            "yield": "1.0%"
           },
           {
             "period": "2025",
             "amount": "0.1 ر.س",
             "date": "18 May 2025",
-            "yield": "2.6%"
+            "yield": "2.5%"
           },
           {
             "period": "2024",
             "amount": "0.1 ر.س",
             "date": "26 November 2024",
-            "yield": "2.6%"
+            "yield": "2.5%"
           },
           {
             "period": "2024",
             "amount": "0.1 ر.س",
             "date": "27 May 2024",
-            "yield": "2.6%"
+            "yield": "2.5%"
           }
         ]
       },
@@ -32010,7 +32010,7 @@
       "freeCashFlow": 0.39,
       "netIncomeB": 0.26,
       "debtToEquity": 230.69,
-      "evEbitda": 13.4,
+      "evEbitda": 13.66,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -32036,14 +32036,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 4.55,
-          "high": 4.58,
-          "low": 4.46,
-          "close": 4.48,
-          "volume": 415574
-        },
         {
           "date": "2025-12-29",
           "open": 4.49,
@@ -34022,11 +34014,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 3.92,
+          "high": 3.92,
+          "low": 3.71,
+          "close": 3.79,
+          "volume": 1657146
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 1657146
+          "volume": 863349
         }
       ]
     },
@@ -34035,24 +34035,24 @@
       "name": "التعاونية للتأمين",
       "sector": "insurance",
       "sector_ar": "التأمين",
-      "price": 91.0,
-      "change": 0.0,
-      "changeAbs": 0.0,
-      "up": true,
+      "price": 90.3,
+      "change": -0.77,
+      "changeAbs": -0.7,
+      "up": false,
       "prevClose": 91.0,
-      "open": 91.0,
-      "dayHigh": 91.0,
-      "dayLow": 89.7,
+      "open": 90.55,
+      "dayHigh": 91.45,
+      "dayLow": 89.45,
       "high52": 137.5,
       "low52": 71.0,
-      "market": "20.46B",
-      "pe": "18.46x",
+      "market": "20.30B",
+      "pe": "18.32x",
       "div": "1.47%",
       "divAmount": 1.33,
       "eps": 4.93,
-      "pbv": "3.44x",
+      "pbv": "3.41x",
       "roe": "20.11%",
-      "vol": "87,358",
+      "vol": "197,994",
       "shares": "224.80M",
       "employees": "غير متاح",
       "website": "https://www.tawuniya.com",
@@ -34133,7 +34133,7 @@
       "freeCashFlow": -4.76,
       "netIncomeB": 1.11,
       "debtToEquity": 13.81,
-      "evEbitda": 10.74,
+      "evEbitda": 10.63,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -34159,14 +34159,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 77.48,
-          "high": 77.48,
-          "low": 76.17,
-          "close": 76.63,
-          "volume": 111109
-        },
         {
           "date": "2025-12-29",
           "open": 76.89,
@@ -36145,11 +36137,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 91.0,
+          "high": 91.0,
+          "low": 89.7,
+          "close": 91.0,
+          "volume": 87358
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 87358
+          "volume": 197994
         }
       ]
     },
@@ -36159,13 +36159,13 @@
       "sector": "insurance",
       "sector_ar": "التأمين",
       "price": 6.3,
-      "change": -0.16,
-      "changeAbs": -0.01,
-      "up": false,
-      "prevClose": 6.31,
-      "open": 6.32,
-      "dayHigh": 6.36,
-      "dayLow": 6.18,
+      "change": 0.0,
+      "changeAbs": 0.0,
+      "up": true,
+      "prevClose": 6.3,
+      "open": 6.22,
+      "dayHigh": 6.65,
+      "dayLow": 6.22,
       "high52": 9.0,
       "low52": 5.2,
       "market": "183.33M",
@@ -36175,7 +36175,7 @@
       "eps": 0.07,
       "pbv": "0.82x",
       "roe": "0.95%",
-      "vol": "288,160",
+      "vol": "837,925",
       "shares": "29.10M",
       "employees": "غير متاح",
       "website": "https://www.acig.com.sa",
@@ -36245,14 +36245,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 7.86,
-          "high": 7.86,
-          "low": 7.37,
-          "close": 7.37,
-          "volume": 270997
-        },
         {
           "date": "2025-12-29",
           "open": 7.32,
@@ -38231,11 +38223,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 6.32,
+          "high": 6.36,
+          "low": 6.18,
+          "close": 6.3,
+          "volume": 288160
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 288160
+          "volume": 837925
         }
       ]
     },
@@ -38244,24 +38244,24 @@
       "name": "ميلاء للتأمين",
       "sector": "insurance",
       "sector_ar": "التأمين",
-      "price": 14.06,
-      "change": -2.23,
-      "changeAbs": -0.32,
+      "price": 13.95,
+      "change": -0.78,
+      "changeAbs": -0.11,
       "up": false,
-      "prevClose": 14.38,
-      "open": 14.37,
-      "dayHigh": 14.44,
-      "dayLow": 13.95,
+      "prevClose": 14.06,
+      "open": 14.04,
+      "dayHigh": 14.12,
+      "dayLow": 13.84,
       "high52": 17.84,
       "low52": 11.04,
-      "market": "1.94B",
-      "pe": "19.8x",
+      "market": "1.93B",
+      "pe": "19.65x",
       "div": "غير متاح",
       "divAmount": 3.0,
       "eps": 0.71,
-      "pbv": "1.16x",
+      "pbv": "1.15x",
       "roe": "7.97%",
-      "vol": "553,205",
+      "vol": "618,117",
       "shares": "138.16M",
       "employees": "غير متاح",
       "website": "https://www.medgulf.com.sa",
@@ -38304,19 +38304,19 @@
             "period": "2012",
             "amount": "3.0 ر.س",
             "date": "01 April 2012",
-            "yield": "21.4%"
+            "yield": "21.5%"
           },
           {
             "period": "2011",
             "amount": "1.88 ر.س",
             "date": "09 May 2011",
-            "yield": "13.3%"
+            "yield": "13.5%"
           },
           {
             "period": "2010",
             "amount": "1.13 ر.س",
             "date": "06 April 2010",
-            "yield": "8.0%"
+            "yield": "8.1%"
           }
         ]
       },
@@ -38324,7 +38324,7 @@
       "freeCashFlow": 0.71,
       "netIncomeB": 0.11,
       "debtToEquity": 0.7,
-      "evEbitda": 1.47,
+      "evEbitda": 1.34,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -38350,14 +38350,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 11.86,
-          "high": 11.86,
-          "low": 11.07,
-          "close": 11.07,
-          "volume": 1029091
-        },
         {
           "date": "2025-12-29",
           "open": 11.09,
@@ -40336,11 +40328,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 14.37,
+          "high": 14.44,
+          "low": 13.93,
+          "close": 14.06,
+          "volume": 553205
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 553205
+          "volume": 618117
         }
       ]
     },
@@ -40349,24 +40349,24 @@
       "name": "دار الأركان",
       "sector": "realestate",
       "sector_ar": "العقارات",
-      "price": 19.58,
-      "change": 0.41,
-      "changeAbs": 0.08,
+      "price": 19.81,
+      "change": 1.17,
+      "changeAbs": 0.23,
       "up": true,
-      "prevClose": 19.5,
-      "open": 19.56,
-      "dayHigh": 19.61,
-      "dayLow": 19.42,
+      "prevClose": 19.58,
+      "open": 19.5,
+      "dayHigh": 19.81,
+      "dayLow": 19.32,
       "high52": 21.4,
       "low52": 15.15,
-      "market": "21.15B",
-      "pe": "17.33x",
+      "market": "21.39B",
+      "pe": "17.53x",
       "div": "غير متاح",
       "divAmount": 0.5,
       "eps": 1.13,
-      "pbv": "0.92x",
+      "pbv": "0.93x",
       "roe": "5.44%",
-      "vol": "222,391",
+      "vol": "350,282",
       "shares": "1.08B",
       "employees": "غير متاح",
       "website": "https://www.daralarkan.com",
@@ -40409,7 +40409,7 @@
             "period": "2018",
             "amount": "0.5 ر.س",
             "date": "16 May 2018",
-            "yield": "2.6%"
+            "yield": "2.5%"
           }
         ]
       },
@@ -40417,7 +40417,7 @@
       "freeCashFlow": 0.89,
       "netIncomeB": 1.22,
       "debtToEquity": 74.43,
-      "evEbitda": 16.35,
+      "evEbitda": 16.49,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -40443,14 +40443,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 15.81,
-          "high": 15.98,
-          "low": 15.6,
-          "close": 15.8,
-          "volume": 385933
-        },
         {
           "date": "2025-12-29",
           "open": 15.77,
@@ -42429,11 +42421,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 19.56,
+          "high": 19.61,
+          "low": 19.42,
+          "close": 19.58,
+          "volume": 222391
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 222391
+          "volume": 350282
         }
       ]
     },
@@ -42442,24 +42442,24 @@
       "name": "المملكة القابضة",
       "sector": "realestate",
       "sector_ar": "العقارات",
-      "price": 12.2,
-      "change": -2.24,
-      "changeAbs": -0.28,
-      "up": false,
-      "prevClose": 12.48,
-      "open": 12.49,
-      "dayHigh": 12.49,
+      "price": 12.41,
+      "change": 1.72,
+      "changeAbs": 0.21,
+      "up": true,
+      "prevClose": 12.2,
+      "open": 12.2,
+      "dayHigh": 12.5,
       "dayLow": 12.2,
       "high52": 15.94,
       "low52": 7.72,
-      "market": "45.21B",
-      "pe": "32.11x",
-      "div": "2.24%",
+      "market": "45.99B",
+      "pe": "32.66x",
+      "div": "2.3%",
       "divAmount": 0.07,
       "eps": 0.38,
-      "pbv": "0.7x",
+      "pbv": "0.71x",
       "roe": "2.51%",
-      "vol": "166,868",
+      "vol": "116,114",
       "shares": "3.71B",
       "employees": "غير متاح",
       "website": "https://www.kingdom.com.sa/homepage",
@@ -42540,7 +42540,7 @@
       "freeCashFlow": 0.59,
       "netIncomeB": 1.42,
       "debtToEquity": 21.95,
-      "evEbitda": 42.15,
+      "evEbitda": 42.7,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -42584,14 +42584,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 7.74,
-          "high": 7.79,
-          "low": 7.69,
-          "close": 7.74,
-          "volume": 108095
-        },
         {
           "date": "2025-12-29",
           "open": 7.71,
@@ -44570,11 +44562,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 12.49,
+          "high": 12.49,
+          "low": 12.2,
+          "close": 12.2,
+          "volume": 166868
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 166868
+          "volume": 116114
         }
       ]
     },
@@ -44583,24 +44583,24 @@
       "name": "المراعي",
       "sector": "industrial",
       "sector_ar": "الصناعة",
-      "price": 182.2,
-      "change": -2.25,
-      "changeAbs": -4.2,
+      "price": 180.2,
+      "change": -1.1,
+      "changeAbs": -2.0,
       "up": false,
-      "prevClose": 186.4,
-      "open": 186.4,
-      "dayHigh": 187.0,
-      "dayLow": 180.0,
+      "prevClose": 182.2,
+      "open": 182.2,
+      "dayHigh": 182.3,
+      "dayLow": 178.0,
       "high52": 248.4,
       "low52": 158.8,
-      "market": "5.82B",
-      "pe": "19.38x",
-      "div": "6.97%",
+      "market": "5.76B",
+      "pe": "19.17x",
+      "div": "7.14%",
       "divAmount": 5.0,
       "eps": 9.4,
-      "pbv": "3.73x",
+      "pbv": "3.69x",
       "roe": "18.12%",
-      "vol": "37,781",
+      "vol": "37,548",
       "shares": "31.96M",
       "employees": "غير متاح",
       "website": "https://www.sadafco.com",
@@ -44643,7 +44643,7 @@
             "period": "2026",
             "amount": "5.0 ر.س",
             "date": "20 September 2026",
-            "yield": "2.7%"
+            "yield": "2.8%"
           },
           {
             "period": "2026",
@@ -44661,7 +44661,7 @@
             "period": "2025",
             "amount": "9.0 ر.س",
             "date": "20 March 2025",
-            "yield": "4.9%"
+            "yield": "5.0%"
           },
           {
             "period": "2024",
@@ -44681,7 +44681,7 @@
       "freeCashFlow": 0.01,
       "netIncomeB": 0.3,
       "debtToEquity": 4.21,
-      "evEbitda": 12.8,
+      "evEbitda": 12.65,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -44713,14 +44713,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 223.35,
-          "high": 224.29,
-          "low": 218.94,
-          "close": 224.29,
-          "volume": 15797
-        },
         {
           "date": "2025-12-29",
           "open": 224.29,
@@ -46699,11 +46691,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 186.4,
+          "high": 187.0,
+          "low": 180.0,
+          "close": 182.2,
+          "volume": 37781
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 37781
+          "volume": 37548
         }
       ]
     },
@@ -46712,24 +46712,24 @@
       "name": "يانساب",
       "sector": "energy",
       "sector_ar": "الطاقة",
-      "price": 30.26,
-      "change": 0.6,
-      "changeAbs": 0.18,
-      "up": true,
-      "prevClose": 30.08,
-      "open": 30.1,
-      "dayHigh": 30.32,
-      "dayLow": 30.06,
+      "price": 29.58,
+      "change": -2.25,
+      "changeAbs": -0.68,
+      "up": false,
+      "prevClose": 30.26,
+      "open": 30.14,
+      "dayHigh": 30.14,
+      "dayLow": 29.5,
       "high52": 38.44,
       "low52": 24.0,
-      "market": "17.02B",
-      "pe": "37.83x",
-      "div": "6.65%",
+      "market": "16.64B",
+      "pe": "36.98x",
+      "div": "6.61%",
       "divAmount": 1.0,
       "eps": 0.8,
-      "pbv": "1.67x",
+      "pbv": "1.63x",
       "roe": "4.33%",
-      "vol": "103,742",
+      "vol": "388,953",
       "shares": "562.50M",
       "employees": "غير متاح",
       "website": "https://www.yansab.com.sa",
@@ -46772,31 +46772,31 @@
             "period": "2026",
             "amount": "1.0 ر.س",
             "date": "07 September 2026",
-            "yield": "3.3%"
+            "yield": "3.4%"
           },
           {
             "period": "2026",
             "amount": "1.0 ر.س",
             "date": "18 February 2026",
-            "yield": "3.3%"
+            "yield": "3.4%"
           },
           {
             "period": "2025",
             "amount": "1.0 ر.س",
             "date": "25 August 2025",
-            "yield": "3.3%"
+            "yield": "3.4%"
           },
           {
             "period": "2025",
             "amount": "1.0 ر.س",
             "date": "26 February 2025",
-            "yield": "3.3%"
+            "yield": "3.4%"
           },
           {
             "period": "2024",
             "amount": "1.0 ر.س",
             "date": "01 August 2024",
-            "yield": "3.3%"
+            "yield": "3.4%"
           },
           {
             "period": "2024",
@@ -46810,7 +46810,7 @@
       "freeCashFlow": 0.33,
       "netIncomeB": 0.45,
       "debtToEquity": 1.04,
-      "evEbitda": 10.23,
+      "evEbitda": 9.97,
       "announcements": [
         {
           "date": "29 December 2026",
@@ -46836,14 +46836,6 @@
       "subsidiaries": [],
       "peers": [],
       "historical": [
-        {
-          "date": "2025-12-28",
-          "open": 25.76,
-          "high": 25.77,
-          "low": 25.16,
-          "close": 25.17,
-          "volume": 299048
-        },
         {
           "date": "2025-12-29",
           "open": 25.17,
@@ -48822,11 +48814,19 @@
         },
         {
           "date": "2026-12-28",
+          "open": 30.1,
+          "high": 30.32,
+          "low": 30.06,
+          "close": 30.26,
+          "volume": 103742
+        },
+        {
+          "date": "2026-12-29",
           "open": NaN,
           "high": NaN,
           "low": NaN,
           "close": NaN,
-          "volume": 103742
+          "volume": 388953
         }
       ]
     }
